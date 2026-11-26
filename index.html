@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<title>Redirecting…</title>
-</head>
-<body>
-<p id="m">Redirecting…</p>
-<script id="maria-links" type="application/json">{"cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef":"https://lifewithmaya.com/cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef/","cheesy-taco-hashbrown-casserole":"https://lifewithmaya.com/cheesy-taco-hashbrown-casserole/","classic-ground-beef-soup":"https://lifewithmaya.com/classic-ground-beef-soup/","comforting-beefaroni":"https://lifewithmaya.com/comforting-beefaroni/","comforting-ground-beef-goulash":"https://lifewithmaya.com/comforting-ground-beef-goulash/","cottage-cheese-ground-beef-and-sweet-potato-bowls":"https://lifewithmaya.com/cottage-cheese-ground-beef-and-sweet-potato-bowls/","creamy-ground-beef-bowtie-pasta-with-mozzarella-and-parmesan":"https://lifewithmaya.com/creamy-ground-beef-bowtie-pasta-with-mozzarella-and-parmesan/","creamy-rotel-pasta-ground-beef":"https://lifewithmaya.com/creamy-rotel-pasta-ground-beef/","crispy-oven-baked-beef-taquitos":"https://lifewithmaya.com/crispy-oven-baked-beef-taquitos/","doritos-taco-casserole-with-ground-beef":"https://lifewithmaya.com/doritos-taco-casserole-with-ground-beef/"}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lifewithmaya.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef":"https://lifewithmaya.com/cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef/","cheesy-taco-hashbrown-casserole":"https://lifewithmaya.com/cheesy-taco-hashbrown-casserole/","classic-ground-beef-soup":"https://lifewithmaya.com/classic-ground-beef-soup/","comforting-beefaroni":"https://lifewithmaya.com/comforting-beefaroni/","comforting-ground-beef-goulash":"https://lifewithmaya.com/comforting-ground-beef-goulash/","cottage-cheese-ground-beef-and-sweet-potato-bowls":"https://lifewithmaya.com/cottage-cheese-ground-beef-and-sweet-potato-bowls/","creamy-ground-beef-bowtie-pasta-with-mozzarella-and-parmesan":"https://lifewithmaya.com/creamy-ground-beef-bowtie-pasta-with-mozzarella-and-parmesan/","creamy-rotel-pasta-ground-beef":"https://lifewithmaya.com/creamy-rotel-pasta-ground-beef/","crispy-oven-baked-beef-taquitos":"https://lifewithmaya.com/crispy-oven-baked-beef-taquitos/","doritos-taco-casserole-with-ground-beef":"https://lifewithmaya.com/doritos-taco-casserole-with-ground-beef/","crockpot-white-chicken-chili-easy":"https://lifewithmaya.com/crockpot-white-chicken-chili-easy/","delicious-crockpot-steak-bites":"https://lifewithmaya.com/delicious-crockpot-steak-bites/","delicious-sweet-hawaiian-crockpot-chicken":"https://lifewithmaya.com/delicious-sweet-hawaiian-crockpot-chicken/","easy-frozen-meatball-pot-roast":"https://lifewithmaya.com/easy-frozen-meatball-pot-roast/","gluten-free-slow-cooker-honey-garlic-chicken":"https://lifewithmaya.com/gluten-free-slow-cooker-honey-garlic-chicken/"}</script>
 <script>
 (function () {
   var links = JSON.parse(document.getElementById("maria-links").textContent);
@@ -16,7 +15,7 @@
   try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
   slug = slug.toLowerCase().replace(/\/+$/, "");
   var to = links[slug];
-  if (!to) { document.title = "Page not found"; document.getElementById("m").textContent = "Page not found."; return; }
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
   var extra = parts.filter(Boolean).join("&");
   if (extra) {
     var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
@@ -25,5 +24,7 @@
   location.replace(to);
 })();
 </script>
+</head>
+<body>
 </body>
 </html>
